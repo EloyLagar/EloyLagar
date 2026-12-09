@@ -21,11 +21,11 @@
 ### 🎧 On repeat this week
 
 <!-- SPOTIFY:START -->
-<a href="https://stats.fm/track/368601034"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/e8/70/e7e8703d-bab8-0943-bc0a-8c541a99bdbf/885288496932.jpg/768x768bb.jpg" width="150" align="left" alt="Icare (LFDL) cover"></a>
+<a href="https://stats.fm/track/313120887"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/5e/15/b15e15e0-f611-c93a-409d-e170a0e27743/196872846911.jpg/768x768bb.jpg" width="150" align="left" alt="RE FORRO cover"></a>
 
-**[Icare (LFDL)](https://stats.fm/track/368601034)**  
-Alcalá Norte  
-<sub>My most played track on Spotify in the last week · 24 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
+**[RE FORRO](https://stats.fm/track/313120887)**  
+CA7RIEL, Paco Amoroso  
+<sub>My most played track on Spotify in the last week · 27 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
 
 <br clear="left"/>
 <!-- SPOTIFY:END -->
