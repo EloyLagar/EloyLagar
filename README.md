@@ -25,7 +25,7 @@
 
 **[RE FORRO](https://stats.fm/track/313120887)**  
 CA7RIEL, Paco Amoroso  
-<sub>My most played track on Spotify in the last week · 27 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
+<sub>My most played track on Spotify in the last week · 29 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
 
 <br clear="left"/>
 <!-- SPOTIFY:END -->
