@@ -21,11 +21,11 @@
 ### 🎧 On repeat this week
 
 <!-- SPOTIFY:START -->
-<a href="https://stats.fm/track/313120887"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/5e/15/b15e15e0-f611-c93a-409d-e170a0e27743/196872846911.jpg/768x768bb.jpg" width="150" align="left" alt="RE FORRO cover"></a>
+<a href="https://stats.fm/track/49281503"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/41/d4/20/41d420bd-2ccf-5c52-8f4b-83c91631bcf8/5023224233127.jpg/768x768bb.jpg" width="150" align="left" alt="And the Beat Goes On (12 Remix) cover"></a>
 
-**[RE FORRO](https://stats.fm/track/313120887)**  
-CA7RIEL, Paco Amoroso  
-<sub>My most played track on Spotify in the last week · 28 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
+**[And the Beat Goes On (12 Remix)](https://stats.fm/track/49281503)**  
+The Whispers  
+<sub>My most played track on Spotify in the last week · 14 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
 
 <br clear="left"/>
 <!-- SPOTIFY:END -->
