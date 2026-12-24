@@ -25,7 +25,7 @@
 
 **[And the Beat Goes On (12 Remix)](https://stats.fm/track/49281503)**  
 The Whispers  
-<sub>My most played track on Spotify in the last week · 14 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
+<sub>My most played track on Spotify in the last week · 15 plays · via <a href="https://stats.fm/viller">stats.fm</a></sub>
 
 <br clear="left"/>
 <!-- SPOTIFY:END -->
